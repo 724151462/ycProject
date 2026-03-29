@@ -1,0 +1,61 @@
+[
+  {
+    "id": "1774771178705",
+    "taskId": "task_738d5200d6c94e77",
+    "text": "11",
+    "referenceImages": [
+      {
+        "url": "https://yc-tuchuang.oss-cn-shenzhen.aliyuncs.com/images/1774771164494-zt0760m89v.png"
+      },
+      {
+        "url": "https://yc-tuchuang.oss-cn-shenzhen.aliyuncs.com/images/1774771171641-ys1c93syel.png"
+      }
+    ],
+    "referenceVideos": [],
+    "referenceAudios": [],
+    "generateAudio": true,
+    "ratio": "16:9",
+    "duration": 4,
+    "watermark": false,
+    "tools": [],
+    "model": "ep-20260307130721-bx7tv",
+    "videoUrl": null,
+    "status": "failed",
+    "createdAt": "2026-03-29T07:59:38.705Z",
+    "updatedAt": "2026-03-29T09:57:34.240Z",
+    "error": "请求失败，输入的图像中包含真实人物"
+  },
+  {
+    "id": "1774609113645",
+    "taskId": "task_ee3acbfc332545ad",
+    "text": "1",
+    "referenceImages": [
+      {
+        "url": "https://yc-tuchuang.oss-cn-shenzhen.aliyuncs.com/images/1774609105094-28d3gp2o7lh.png"
+      },
+      {
+        "url": "https://yc-tuchuang.oss-cn-shenzhen.aliyuncs.com/images/1774609104900-epotfqzdvlb.png"
+      }
+    ],
+    "referenceVideos": [
+      {
+        "url": "https://yc-tuchuang.oss-cn-shenzhen.aliyuncs.com/images/1774609104929-o6ba33v34r.mp4"
+      }
+    ],
+    "referenceAudios": [
+      {
+        "url": "https://yc-tuchuang.oss-cn-shenzhen.aliyuncs.com/images/1774609104926-cyrx9diq9w6.MP3"
+      }
+    ],
+    "generateAudio": true,
+    "ratio": "16:9",
+    "duration": 4,
+    "watermark": false,
+    "tools": [],
+    "model": "ep-20260307130721-bx7tv",
+    "videoUrl": "https://ark-acg-cn-beijing.tos-cn-beijing.volces.com/doubao-seedance-2-0/02177460923795800000000000000000000ffffac15a47374a67c.mp4?X-Tos-Algorithm=TOS4-HMAC-SHA256&X-Tos-Credential=***REDACTED***",
+    "status": "completed",
+    "createdAt": "2026-03-27T10:58:33.645Z",
+    "updatedAt": "2026-03-27T11:04:39.862Z"
+  }
+]
